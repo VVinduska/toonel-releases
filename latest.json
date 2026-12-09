@@ -1,6 +1,6 @@
 {
-  "version": "1.2",
-  "apk": "toonel-1.2.apk",
-  "size": 120653,
-  "notes": "- Funguje otevírání ze sdílených odkazů (share.google apod.)\n- Podkapitoly jako 1.1 se už nepřeskakují\n- Čistá čtečka najde víc stránek"
+  "version": "1.3",
+  "apk": "toonel-1.3.apk",
+  "size": 464286,
+  "notes": "- Otevření kapitoly podle čísla (v detailu manhwy)\n- Fialové barvy a nová ikona"
 }
