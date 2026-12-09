@@ -1,6 +1,6 @@
 {
-  "version": "1.9",
-  "apk": "toonel-1.9.apk",
-  "size": 501215,
-  "notes": "- Sdílení novel: v detailu tlačítko Sdílet\n- Kdo dostane odkaz, přidá si novelu i s webem jedním klepnutím"
+  "version": "1.10",
+  "apk": "toonel-1.10.apk",
+  "size": 583200,
+  "notes": "- Nové grafické logo v knihovně\n- Sdílení novel přes odkaz (tlačítko Sdílet v detailu)"
 }
