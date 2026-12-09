@@ -1,6 +1,6 @@
 {
-  "version": "1.4",
-  "apk": "toonel-1.4.apk",
-  "size": 464286,
-  "notes": "- Vložený text s odkazem (třeba ze sdílení Googlu) se otevře správně\n- Text bez odkazu se vyhledá"
+  "version": "1.5",
+  "apk": "toonel-1.5.apk",
+  "size": 488927,
+  "notes": "- Vložený text s odkazem (třeba ze sdílení Googlu) se otevře správně\n- Text bez odkazu se vyhledá\n- Ikona vedle názvu v knihovně"
 }
