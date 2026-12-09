@@ -1,6 +1,6 @@
 {
-  "version": "1.1",
-  "apk": "toonel-1.1.apk",
+  "version": "1.2",
+  "apk": "toonel-1.2.apk",
   "size": 120653,
-  "notes": "- Nový název Toonel a modrá ikona\n- Aktualizace přímo v aplikaci"
+  "notes": "- Funguje otevírání ze sdílených odkazů (share.google apod.)\n- Podkapitoly jako 1.1 se už nepřeskakují\n- Čistá čtečka najde víc stránek"
 }
