@@ -1,6 +1,6 @@
 {
-  "version": "1.10",
-  "apk": "toonel-1.10.apk",
-  "size": 583200,
-  "notes": "- Nové grafické logo v knihovně\n- Sdílení novel přes odkaz (tlačítko Sdílet v detailu)"
+  "version": "1.11",
+  "apk": "toonel-1.11.apk",
+  "size": 599980,
+  "notes": "- Plynulé čtení: další kapitola se připojí pod aktuální\n- Upozornění na nové kapitoly\n- Řazení knihovny a zobrazení jako seznam"
 }
