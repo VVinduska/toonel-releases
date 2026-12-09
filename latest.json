@@ -1,6 +1,6 @@
 {
-  "version": "1.8",
-  "apk": "toonel-1.8.apk",
-  "size": 497119,
-  "notes": "- Obrázky hledá i v databázi MangaUpdates (najde třeba Shadow Slave)\n- Manhwy, které se dřív nenašly, zkusí znovu"
+  "version": "1.9",
+  "apk": "toonel-1.9.apk",
+  "size": 501215,
+  "notes": "- Sdílení novel: v detailu tlačítko Sdílet\n- Kdo dostane odkaz, přidá si novelu i s webem jedním klepnutím"
 }
