@@ -1,6 +1,6 @@
 {
-  "version": "1.11",
-  "apk": "toonel-1.11.apk",
-  "size": 599980,
-  "notes": "- Plynulé čtení: další kapitola se připojí pod aktuální\n- Upozornění na nové kapitoly\n- Řazení knihovny a zobrazení jako seznam"
+  "version": "1.12",
+  "apk": "toonel-1.12.apk",
+  "size": 3666987,
+  "notes": "- Automatické posouvání s nastavitelnou rychlostí\n- Předčítání textu z obrázků hlasem Googlu (zkušební)"
 }
