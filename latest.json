@@ -1,6 +1,6 @@
 {
-  "version": "1.7",
-  "apk": "toonel-1.7.apk",
+  "version": "1.8",
+  "apk": "toonel-1.8.apk",
   "size": 497119,
-  "notes": "- Obrázky, žánry a popisy z databáze AniList\n- Obrázek u každé manhwy jde změnit (i z galerie)\n- Štít jako ikona, tlačítko Přidat novelu"
+  "notes": "- Obrázky hledá i v databázi MangaUpdates (najde třeba Shadow Slave)\n- Manhwy, které se dřív nenašly, zkusí znovu"
 }
