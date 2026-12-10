@@ -1,6 +1,6 @@
 {
-  "version": "1.13",
-  "apk": "toonel-1.13.apk",
-  "size": 3670535,
-  "notes": "- Předčítání hlasy Googlu, stejně jako v Riptile\n- Tlačítko Hlas u rychlosti řeči: vyber si hlas, hned se použije\n- Plynulejší čtení textu z bublin"
+  "version": "1.14",
+  "apk": "toonel-1.14.apk",
+  "size": 17457271,
+  "notes": "- Předčítání přirozeným neuronovým hlasem Supertonic (v telefonu, bez internetu)\n- Hlas se při prvním předčítání jednou stáhne (~400 MB)\n- 10 hlasů s ukázkou: tlačítko Hlas ve čtečce nebo Nastavení → Předčítání"
 }
