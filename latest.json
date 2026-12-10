@@ -1,6 +1,6 @@
 {
-  "version": "1.14",
-  "apk": "toonel-1.14.apk",
-  "size": 17457271,
-  "notes": "- Předčítání přirozeným neuronovým hlasem Supertonic (v telefonu, bez internetu)\n- Hlas se při prvním předčítání jednou stáhne (~400 MB)\n- 10 hlasů s ukázkou: tlačítko Hlas ve čtečce nebo Nastavení → Předčítání"
+  "version": "1.15",
+  "apk": "toonel-1.15.apk",
+  "size": 17457263,
+  "notes": "- Toonel hledá novou verzi sám při každém spuštění"
 }
