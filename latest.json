@@ -1,6 +1,6 @@
 {
-  "version": "1.16",
-  "apk": "toonel-1.16.apk",
-  "size": 17458475,
-  "notes": "- Předčítání ukazuje celou scénu (obrázek), ke které text patří, ne jen bublinu\n- Když je scéna vidět, stránka se mezi bublinami nehýbe"
+  "version": "1.17",
+  "apk": "toonel-1.17.apk",
+  "size": 17458159,
+  "notes": "- Předčítání už stránkou neskáče: čte to, co vidíš, a počká, až posuneš níž\n- Jde zapnout spolu s automatickým posouváním"
 }
