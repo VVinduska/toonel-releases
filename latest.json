@@ -1,6 +1,6 @@
 {
-  "version": "1.12",
-  "apk": "toonel-1.12.apk",
-  "size": 3666987,
-  "notes": "- Automatické posouvání s nastavitelnou rychlostí\n- Předčítání textu z obrázků hlasem Googlu (zkušební)"
+  "version": "1.13",
+  "apk": "toonel-1.13.apk",
+  "size": 3670535,
+  "notes": "- Předčítání hlasy Googlu, stejně jako v Riptile\n- Tlačítko Hlas u rychlosti řeči: vyber si hlas, hned se použije\n- Plynulejší čtení textu z bublin"
 }
