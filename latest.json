@@ -1,6 +1,6 @@
 {
-  "version": "1.17",
-  "apk": "toonel-1.17.apk",
-  "size": 17458159,
-  "notes": "- Předčítání už stránkou neskáče: čte to, co vidíš, a počká, až posuneš níž\n- Jde zapnout spolu s automatickým posouváním"
+  "version": "1.18",
+  "apk": "toonel-1.18.apk",
+  "size": 17460075,
+  "notes": "- Na stránce manhwy je nahoře tlačítko + Do knihovny\n- Manhwu tak přidáš do Plánuji bez otevírání kapitoly"
 }
