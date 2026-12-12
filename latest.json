@@ -1,6 +1,6 @@
 {
-  "version": "1.19",
-  "apk": "toonel-1.19.apk",
-  "size": 17460879,
-  "notes": "- Na stránce manhwy je nahoře tlačítko + Do knihovny\n- Aktualizace zabírají méně místa v telefonu (staré instalačky se mažou)"
+  "version": "1.20",
+  "apk": "toonel-1.20.apk",
+  "size": 17460987,
+  "notes": "- Na stránce manhwy je nahoře tlačítko + Do knihovny\n- Kapitoly na webech jako vortexscans se rozpoznají i po přechodu bez načtení stránky\n- Aktualizace zabírají méně místa v telefonu"
 }
