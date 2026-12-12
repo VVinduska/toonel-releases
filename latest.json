@@ -1,6 +1,6 @@
 {
-  "version": "1.18",
-  "apk": "toonel-1.18.apk",
-  "size": 17460075,
-  "notes": "- Na stránce manhwy je nahoře tlačítko + Do knihovny\n- Manhwu tak přidáš do Plánuji bez otevírání kapitoly"
+  "version": "1.19",
+  "apk": "toonel-1.19.apk",
+  "size": 17460879,
+  "notes": "- Na stránce manhwy je nahoře tlačítko + Do knihovny\n- Aktualizace zabírají méně místa v telefonu (staré instalačky se mažou)"
 }
